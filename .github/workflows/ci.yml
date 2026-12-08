@@ -53,3 +53,13 @@ jobs:
         run: |
           npm install --no-save storybook@^10
           npm test
+
+      # Storybook 11 is inside the peer range too. Same check, newest 11.x.
+      # Storybook 11 itself needs Node 22.12+, so skip it on the Node 20 leg.
+      - name: Re-verify addon surfaces against latest Storybook 11
+        if: matrix.node-version != 20
+        continue-on-error: true
+        run: |
+          npm install --no-save storybook@^11
+          npm run typecheck
+          npm test

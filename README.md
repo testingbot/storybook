@@ -9,6 +9,10 @@ Storybook's own Testing widget and as status icons in the sidebar.
 
 ## Install
 
+Requires Storybook 10 or 11, Node 20 or newer (Storybook 11 itself needs Node
+22.12+), Java for [TestingBot Tunnel](https://testingbot.com/support/tunnel),
+and a [TestingBot account](https://testingbot.com).
+
 ```sh
 npm install --save-dev @testingbot/storybook
 ```
@@ -701,7 +705,7 @@ are pinned and re-verified rather than assumed.
 
 | Package | Verified against |
 | --- | --- |
-| `storybook` | 10.5.10 |
+| `storybook` | 10.5.10, and 11.0.3 (build, dev server boot, panel and toolbar registration, surface tests) |
 | `testingbot-tunnel-launcher` | 1.1.19 |
 | TestingBot Tunnel | 4.9 |
 

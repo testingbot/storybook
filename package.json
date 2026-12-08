@@ -32,10 +32,10 @@
     "LICENSE"
   ],
   "keywords": [
-    "storybook",
-    "storybook-addons",
-    "addon",
+    "storybook-addon",
     "test",
+    "storybook",
+    "addon",
     "visual",
     "visual-testing",
     "cross-browser",

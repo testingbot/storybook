@@ -33,11 +33,13 @@
   ],
   "keywords": [
     "storybook",
-    "storybook-addons",
+    "storybook-addon",
     "addon",
     "test",
+    "testing",
     "visual",
     "visual-testing",
+    "visual-regression",
     "cross-browser",
     "real-devices",
     "testingbot",
@@ -53,7 +55,7 @@
       "web-components",
       "html"
     ],
-    "icon": "https://testingbot.com/assets/logo.png"
+    "icon": "https://testingbot.com/assets/logo-head.svg"
   },
   "scripts": {
     "build": "tsup",
@@ -70,7 +72,7 @@
     "testingbot-tunnel-launcher": "^1.1.19"
   },
   "peerDependencies": {
-    "storybook": "^10"
+    "storybook": "^10.0.0 || ^11.0.0"
   },
   "devDependencies": {
     "@eslint/js": "^9.39.5",
